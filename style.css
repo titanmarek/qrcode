@@ -1,0 +1,33 @@
+h2{
+    padding: 5px;
+    text-align: center;
+    font-family: Outfit;
+    border-radius: 20px;
+    color: hsl(218, 44%, 22%);
+}
+.box img{
+    width: 100%;
+    border-radius: 20px;
+}
+.box{
+    width: 325px;
+    height: 540px;
+    background-color: white;
+    box-sizing: border-box;
+    justify-content: center;
+    margin: 0 auto;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+}
+p{
+    text-align: center;
+    font-family: Outfit; 
+    border-radius: 20px;
+    color: hsl(216, 15%, 48%);
+}
+body{
+    background-color: hsl(212, 45%, 89%);
+    padding: 200px;
+}
